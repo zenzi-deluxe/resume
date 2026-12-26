@@ -3,8 +3,14 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
+        <meta name="description" content="Daniele Lorenzi, Ph.D.: software engineer in Bitmovin's Web Player team, with research in video streaming, multimedia networking and QoE." />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Daniele Lorenzi" />
+        <meta property="og:description" content="Daniele Lorenzi, Ph.D.: software engineer in Bitmovin's Web Player team, with research in video streaming, multimedia networking and QoE." />
+        <meta property="og:url" content="https://zenzi-deluxe.github.io/resume/" />
+        <meta property="og:image" content="https://zenzi-deluxe.github.io/resume/assets/img/og-profile.jpg" />
+        <meta name="twitter:card" content="summary" />
+        <meta name="author" content="Daniele Lorenzi" />
         <title>Daniele Lorenzi | Homepage</title>
         <link rel="icon" type="image/x-icon" href="assets/img/favicon_whitebg.svg"/>
         <!-- Font Awesome icons (free version)-->
@@ -14,13 +20,14 @@
         <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
         <!-- Core theme CSS (includes Bootstrap)-->
         <link href="css/styles.css" rel="stylesheet" />
+        <link href="css/abr-game.css" rel="stylesheet" />
     </head>
     <body id="page-top">
         <!-- Navigation-->
         <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
             <a class="navbar-brand js-scroll-trigger" href="#page-top">
                 <span class="d-block d-lg-none">Daniele Lorenzi</span>
-                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile.png" alt="..." /></span>
+                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile.webp" width="400" height="400" alt="Portrait of Daniele Lorenzi" /></span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="navbarResponsive">
@@ -30,6 +37,7 @@
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#jpublications">Journal Papers</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#cpublications">Conference Papers</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#patents">Patents</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#teaching">Teaching</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#academic">Academic Services</a></li>
                 </ul>
@@ -37,25 +45,10 @@
         </nav>
         <!-- Page Content-->
         <div class="container-fluid p-0">
-            <!-- Minigame -->
-            <div id="gameCanvasWrapper">
-                <!-- Legend -->
-                <div id="gameLegend">
-                    <strong>Controls:</strong> 
-                    <span style="margin-left:10px;">⬅️ Left</span> 
-                    <span style="margin-left:10px;">➡️ Right</span> 
-                    <br>
-                    <strong>Legend:</strong> 
-                    <span style="margin-left:10px;">👍 Accepted</span> 
-                    <span style="margin-left:10px;">👎 Rejected</span>
-                </div>
-                <button id="phdButton">Get PhD 🎓</button>
-                <canvas id="gameCanvas" width="300" height="400"></canvas>
-            </div>
             <!-- About-->
             <section class="resume-section" id="about">
                 <div class="resume-section-content">
-                    <span class="profile-pic"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile.png" alt="..." /></span>
+                    <span class="profile-pic"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile.webp" width="400" height="400" alt="Portrait of Daniele Lorenzi" /></span>
                     <h1 class="mb-0">
                         Daniele
                         <span class="text-primary">Lorenzi</span>
@@ -86,6 +79,9 @@
                         <a class="social-icon" href="https://github.com/zenzi-deluxe" target="_blank"><i class="fab fa-github"></i></a>
                         <a class="social-icon" href="https://scholar.google.com/citations?user=UWGXqY0AAAAJ&hl=en" target="_blank"><i class="fa-brands fa-google-scholar"></i></a>
                         <a class="social-icon" href="https://orcid.org/0000-0003-3689-6315" target="_blank"><i class="fa-brands fa-orcid"></i></a>
+                    </div>
+                    <div class="mt-5">
+                        <button id="abrOpen" type="button" class="btn btn-primary btn-lg">▶ Play: can you beat a streaming algorithm?</button>
                     </div>
                 </div>
             </section>
@@ -136,7 +132,31 @@
                     <ul class="fa-ul mb-0">
                         <li>
                             <span class="fa-li"><i class="fas fa-bullhorn text-warning"></i></span>
+                            Our paper &quot;Receptive: Quality- and Energy-Aware Adaptive Neural-Enhanced Video Streaming&quot; has been accepted for publication in ACM Transactions on Multimedia Computing Communications and Applications (TOMM).
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-bullhorn text-warning"></i></span>
+                            Our paper <span style="color:#A2D2DF"><a href="https://doi.org/10.1145/3767308.3836301">&quot;Thin-Client Interactive Gaussian Adaptive Streaming over HTTP/3&quot;</a></span>, has been accepted by the 34th ACM International Conference on Multimedia (MM'26), November 10-14, 2026, Rio de Janeiro, Brazil.
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-bullhorn text-warning"></i></span>
+                            Our paper <span style="color:#A2D2DF"><a href="https://doi.org/10.1109/noms69089.2026.11668391">&quot;QoE Modeling in Volumetric Video Streaming: A Short Survey&quot;</a></span>, has been accepted by the IEEE Network Operations and Management Symposium (NOMS'26), May 18-22, 2026, Rome, Italy.
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-bullhorn text-warning"></i></span>
+                            Our paper <span style="color:#A2D2DF"><a href="https://doi.org/10.1145/3789239.3793285">&quot;Leveraging a Structured Concurrency Framework to Implement MoQ Support in a Web Video Player&quot;</a></span>, has been accepted by the 5th Mile-High Video Conference (MHV'26), February 2-5, 2026, Denver, USA.
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-bullhorn text-warning"></i></span>
+                            In October 2025, I joined <a href="https://bitmovin.com/">Bitmovin</a> as a software engineer in the Web Player team.
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-bullhorn text-warning"></i></span>
                             Our paper <span style="color:#A2D2DF"><a href="https://athena.itec.aau.at/2025/09/neves-real-time-neural-video-enhancement-for-http-adaptive-streaming/">&quot;NeVES: Real-Time Neural Video Enhancement for HTTP Adaptive Streaming&quot;</a></span>, has been accepted by the IEEE International Conference on Visual Communications and Image Processing (IEEE VCIP'25), December 1-4, 2025, Klagenfurt, Austria.
+                        </li>
+                        <li>
+                            <span class="fa-li"><i class="fas fa-bullhorn text-warning"></i></span>
+                            Our patent <a href="https://patents.google.com/patent/US12432407B2/en">&quot;Energy-aware ABR Algorithm for Green HTTP Adaptive Video Streaming&quot;</a> (US 12,432,407 B2) was granted on September 30, 2025.
                         </li>
                         <li>
                             <span class="fa-li"><i class="fas fa-bullhorn text-warning"></i></span>
@@ -208,6 +228,19 @@
                 <div class="resume-section-content">
                     <h2 class="mb-5">Experience</h2>
                     <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Bitmovin</h3>
+                            <div class="subheading mb-3">Software Engineer</div>
+                            <div class="contact-item d-flex align-items-center mb-2">
+                                <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
+                                    <i class="fas fa-location-dot text-warning"></i>
+                                </a>
+                                <span>Web Player team, Klagenfurt, Austria</span>
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">October 2025 - Present</span></div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                         <div class="flex-grow-1">                        
                             <h3 class="mb-0">Alpen-Adria-Universit&auml;t Klagenfurt</h3>
                             <div class="subheading mb-3">Lecturer</div>
@@ -221,6 +254,19 @@
                         <div class="flex-shrink-0"><span class="text-primary">January 2025 - Present</span></div>
                     </div>
                     <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Alpen-Adria-Universit&auml;t Klagenfurt</h3>
+                            <div class="subheading mb-3">Postdoctoral Researcher</div>
+                            <div class="contact-item d-flex align-items-center mb-2">
+                                <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
+                                    <i class="fas fa-location-dot text-warning"></i>
+                                </a>
+                                <span>Department of Information Technology (<a href="https://itec.aau.at">ITEC</a>)</span>
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">August 2025 - October 2025</span></div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                         <div class="flex-grow-1">                        
                             <h3 class="mb-0">Alpen-Adria-Universit&auml;t Klagenfurt</h3>
                             <div class="subheading mb-3">Ph.D. Candidate</div>
@@ -231,7 +277,7 @@
                                 <span><a href="https://athena.itec.aau.at">ATHENA</a>, Department of Information Technology (<a href="https://itec.aau.at">ITEC</a>)</span>
                             </div>
                         </div>
-                        <div class="flex-shrink-0"><span class="text-primary">January 2022 - Present</span></div>
+                        <div class="flex-shrink-0"><span class="text-primary">January 2022 - July 2025</span></div>
                     </div>
                 </div>
             </section>
@@ -240,6 +286,19 @@
             <section class="resume-section" id="jpublications">
                 <div class="resume-section-content">
                     <h2 class="mb-5">Journal Papers</h2>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1 me-5">
+                            <h3 class="mb-0">Receptive: Quality- and Energy-Aware Adaptive Neural-Enhanced Video Streaming</h3>
+                            <div class="subheading mb-3">ACM Transactions on Multimedia Computing Communications and Applications (TOMM)</div>
+                            <div class="contact-item d-flex align-items-center mb-2">
+                                <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
+                                    <i class="fas fa-user text-warning"></i>
+                                </a>
+                                <span><span class="text-primary">Lorenzi, D.</span>, Tashtarian, F., Gorinsky, S., Hajiesmaili, M., Simon, G., Timmerer, C.</span>
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">Accepted, to appear</span></div>
+                    </div>
                     <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                         <div class="flex-grow-1 me-5">                        
                             <h3 class="mb-0">MEDUSA: A Dynamic Codec Switching Approach in HTTP Adaptive Streaming</h3>
@@ -276,6 +335,81 @@
                 <div class="resume-section-content">
                     <h2 class="mb-5">Conference Papers</h2>
                     <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1 me-5">
+                            <h3 class="mb-0">Thin-Client Interactive Gaussian Adaptive Streaming over HTTP/3</h3>
+                            <div class="subheading mb-3">The 34th ACM International Conference on Multimedia (MM'26)</div>
+                            <div class="contact-item d-flex align-items-center mb-0">
+                                <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
+                                    <i class="fas fa-location-dot text-warning"></i>
+                                </a>
+                                <span>Rio de Janeiro, Brazil</span>
+                            </div>
+                            <div class="contact-item d-flex align-items-center mb-2">
+                                <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
+                                    <i class="fas fa-user text-warning"></i>
+                                </a>
+                                <span>Artioli, E., Hung, S.-Y., <span class="text-primary">Lorenzi, D.</span>, Tashtarian, F., Dolati, M., Hsu, C.-H., Timmerer, C.</span>
+                            </div>
+                            <div class="contact-item d-flex align-items-center mb-2">
+                                <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
+                                    <i class="fas fa-link text-warning"></i>
+                                </a>
+                                <span><a href="https://doi.org/10.1145/3767308.3836301">doi.org/10.1145/3767308.3836301</a></span>
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">November 10-14, 2026</span></div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1 me-5">
+                            <h3 class="mb-0">QoE Modeling in Volumetric Video Streaming: A Short Survey</h3>
+                            <div class="subheading mb-3">IEEE Network Operations and Management Symposium (NOMS'26)</div>
+                            <div class="contact-item d-flex align-items-center mb-0">
+                                <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
+                                    <i class="fas fa-location-dot text-warning"></i>
+                                </a>
+                                <span>Rome, Italy</span>
+                            </div>
+                            <div class="contact-item d-flex align-items-center mb-2">
+                                <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
+                                    <i class="fas fa-user text-warning"></i>
+                                </a>
+                                <span>Mozhganfar, M., Khodarahmi, M., <span class="text-primary">Lorenzi, D.</span>, Dolati, M., Tashtarian, F., Khonsari, A., Timmerer, C.</span>
+                            </div>
+                            <div class="contact-item d-flex align-items-center mb-2">
+                                <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
+                                    <i class="fas fa-link text-warning"></i>
+                                </a>
+                                <span><a href="https://doi.org/10.1109/noms69089.2026.11668391">doi.org/10.1109/noms69089.2026.11668391</a></span>
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">May 18-22, 2026</span></div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1 me-5">
+                            <h3 class="mb-0">Leveraging a Structured Concurrency Framework to Implement MoQ Support in a Web Video Player</h3>
+                            <div class="subheading mb-3">The 5th Mile-High Video Conference (MHV'26)</div>
+                            <div class="contact-item d-flex align-items-center mb-0">
+                                <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
+                                    <i class="fas fa-location-dot text-warning"></i>
+                                </a>
+                                <span>The Cable Center, Denver</span>
+                            </div>
+                            <div class="contact-item d-flex align-items-center mb-2">
+                                <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
+                                    <i class="fas fa-user text-warning"></i>
+                                </a>
+                                <span>Hofmeister, W., Talic, A., Zalesky, V., Baxevanaki, L., <span class="text-primary">Lorenzi, D.</span></span>
+                            </div>
+                            <div class="contact-item d-flex align-items-center mb-2">
+                                <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
+                                    <i class="fas fa-link text-warning"></i>
+                                </a>
+                                <span><a href="https://doi.org/10.1145/3789239.3793285">doi.org/10.1145/3789239.3793285</a></span>
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">February 2-5, 2026</span></div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                         <div class="flex-grow-1 me-5">                        
                             <h3 class="mb-0">NeVES: Real-Time Neural Video Enhancement for HTTP Adaptive Streaming</h3>
                             <div class="subheading mb-3">IEEE International Conference on Visual Communications and Image Processing (IEEE VCIP'25)</div>
@@ -291,7 +425,6 @@
                                 </a>
                                 <span><span class="text-primary">Lorenzi, D.</span>, Tashtarian, F., Timmerer, C.</span>
                             </div>
-                            <div class="d-flex mb-2"><img class="paper-img mw-100" src=""></img></div>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">December 1-4, 2025</span></div>
                     </div>
@@ -311,7 +444,6 @@
                                 </a>
                                 <span>Artioli, E., <span class="text-primary">Lorenzi, D.</span>, Vats, S., Tashtarian, F., Timmerer, C.</span>
                             </div>
-                            <div class="d-flex mb-2"><img class="paper-img mw-100" src=""></img></div>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">October 27-31, 2025</span></div>
                     </div>
@@ -331,7 +463,6 @@
                                 </a>
                                 <span>Ghasemi, M., <span class="text-primary">Lorenzi, D.</span>, Dolati, M., Tashtarian, F., Gorinsky, S., Timmerer, C.</span>
                             </div>
-                            <div class="d-flex mb-2"><img class="paper-img mw-100" src=""></img></div>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">October 6-8, 2025</span></div>
                     </div>
@@ -351,7 +482,6 @@
                                 </a>
                                 <span><span class="text-primary">Lorenzi, D.</span>, Artioli, E., Tashtarian, F., Timmerer, C.</span>
                             </div>
-                            <div class="d-flex mb-2"><img class="paper-img mw-100" src=""></img></div>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">September 8, 2025</span></div>
                     </div>
@@ -371,7 +501,6 @@
                                 </a>
                                 <span>Tashtarian, F., Dolati, M., <span class="text-primary">Lorenzi, D.</span>, Mozhganfar, M., Gorinsky, S., Khonsari, A., Timmerer, C., Hellwagner, H.</span>
                             </div>
-                            <div class="d-flex mb-2"><img class="paper-img mw-100" src=""></img></div>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">May 19-22, 2025</span></div>
                     </div>
@@ -391,7 +520,6 @@
                                 </a>
                                 <span>Artioli E., <span class="text-primary">Lorenzi, D.</span>, Tashtarian, F., Timmerer, C.</span>
                             </div>
-                            <div class="d-flex mb-2"><img class="paper-img mw-100" src=""></img></div>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">February 18–20, 2025</span></div>
                     </div>
@@ -411,7 +539,6 @@
                                 </a>
                                 <span><span class="text-primary">Lorenzi, D.</span>, Tashtarian, F., Timmerer, C.</span>
                             </div>
-                            <div class="d-flex mb-2"><img class="paper-img mw-100" src=""></img></div>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">February 18–20, 2025</span></div>
                     </div>
@@ -431,7 +558,6 @@
                                 </a>
                                 <span>Tashtarian, F., <span class="text-primary">Lorenzi, D.</span>, Amirpour, H., Afzal, S., Timmerer, C.</span>
                             </div>
-                            <div class="d-flex mb-2"><img class="paper-img mw-100" src=""></img></div>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">April 15-18, 2024</span></div>
                     </div>
@@ -451,7 +577,6 @@
                                 </a>
                                 <span><span class="text-primary">Lorenzi, D.</span>, Nguyen, M., Tashtarian, F., Timmerer, C.</span>
                             </div>
-                            <div class="d-flex mb-2"><img class="paper-img mw-100" src=""></img></div>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">February 11-14, 2024</span></div>
                     </div>
@@ -471,14 +596,13 @@
                                 </a>
                                 <span>Saeedinia, R., Fatemi, S.O., <span class="text-primary">Lorenzi, D.</span>, Tashtarian, F., Timmerer, C.</span>
                             </div>
-                            <div class="d-flex mb-2"><img class="paper-img mw-100" src=""></img></div>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">November 1-2, 2023</span></div>
                     </div>
                     <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                         <div class="flex-grow-1 me-5">                        
                             <h3 class="mb-0">QoE- and Energy-aware Content Consumption For HTTP Adaptive Streaming</h3>
-                            <div class="subheading mb-3">The 14th ACM Multimedia Systems Conference (MMSys'24) - Doctoral Symposium</div>
+                            <div class="subheading mb-3">The 14th ACM Multimedia Systems Conference (MMSys'23) - Doctoral Symposium</div>
                             <div class="contact-item d-flex align-items-center mb-0">
                                 <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
                                     <i class="fas fa-location-dot text-warning"></i>
@@ -491,7 +615,6 @@
                                 </a>
                                 <span><span class="text-primary">Lorenzi, D.</span></span>
                             </div>
-                            <div class="d-flex mb-2"><img class="paper-img mw-100" src=""></img></div>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">June 7-10, 2023</span></div>
                     </div>
@@ -511,7 +634,6 @@
                                 </a>
                                 <span><span class="text-primary">Lorenzi, D.</span>, Tashtarian, F., Amirpour, H., Timmerer, C., Hellwagner, H.</span>
                             </div>
-                            <div class="d-flex mb-2"><img class="paper-img mw-100" src=""></img></div>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">January 9-12, 2023</span></div>
                     </div>
@@ -529,11 +651,36 @@
                                 <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
                                     <i class="fas fa-user text-warning"></i>
                                 </a>
-                                <span><span class="text-primary">Lorenzi, D.</span>, Nguyen, M., Tashtarian, F., Timmerer, C., Hellwagner, H., Milani, S.</span>
+                                <span><span class="text-primary">Lorenzi, D.</span>, Nguyen, M., Tashtarian, F., Milani, S., Hellwagner, H., Timmerer, C.</span>
                             </div>
-                            <div class="d-flex mb-2"><img class="paper-img mw-100" src=""></img></div>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">December 7-10, 2021</span></div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Patents -->
+            <section class="resume-section" id="patents">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Patents</h2>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1 me-5">
+                            <h3 class="mb-0">Energy-aware ABR Algorithm for Green HTTP Adaptive Video Streaming</h3>
+                            <div class="subheading mb-3">US Patent 12,432,407 B2, Bitmovin GmbH</div>
+                            <div class="contact-item d-flex align-items-center mb-2">
+                                <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
+                                    <i class="fas fa-user text-warning"></i>
+                                </a>
+                                <span><span class="text-primary">Lorenzi, D.</span>, Nguyen, M., Tashtarian, F., Smole, M., Kersche, R., Timmerer, C.</span>
+                            </div>
+                            <div class="contact-item d-flex align-items-center mb-2">
+                                <a class="social-icon me-2" href="#!" style="cursor: context-menu;">
+                                    <i class="fas fa-link text-warning"></i>
+                                </a>
+                                <span><a href="https://patents.google.com/patent/US12432407B2/en">patents.google.com/patent/US12432407B2/en</a></span>
+                            </div>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">September 30, 2025</span></div>
                     </div>
                 </div>
             </section>
@@ -658,11 +805,50 @@
             </section>
             -->
         </div>
+        <!-- Minigame -->
+        <dialog id="abrGame" class="abr-game" aria-labelledby="abrTitle">
+            <div class="abr-bar">
+                <h2 id="abrTitle">Beat the Buffer</h2>
+                <button id="abrClose" type="button" class="abr-close" aria-label="Close game">&times;</button>
+            </div>
+            <div class="abr-hud">
+                <span>You <strong id="abrScore">0</strong></span>
+                <span>🤖 <strong id="abrBotScore">0</strong></span>
+                <div class="abr-buffer">
+                    <span>Buffer</span>
+                    <div class="abr-buffer-track"><div id="abrBufferFill"></div></div>
+                    <span id="abrBufferText"></span>
+                </div>
+            </div>
+            <div class="abr-stage">
+                <canvas id="abrCanvas" tabindex="-1" aria-label="Game: choose the video quality while the network changes"></canvas>
+                <div id="abrEvent" hidden></div>
+                <div class="abr-timeline"><div id="abrProgress"></div></div>
+                <div id="abrIntro" class="abr-panel">
+                    <h3>You are the streaming algorithm</h3>
+                    <p>Pick the video quality while the network changes. Higher quality scores more, but <strong>above the green line</strong> your buffer drains. If it is empty, the video stalls. Nobody knows the future: you see <strong>three possible networks</strong> and how likely each one is.</p>
+                    <p>Use <strong>↑ ↓</strong>, or tap a lane. Every quality change costs a few points.</p>
+                    <button id="abrStart" type="button" class="btn btn-primary btn-lg">Start streaming</button>
+                </div>
+                <div id="abrResult" class="abr-panel" hidden>
+                    <h3 id="abrResultTitle"></h3>
+                    <div class="abr-final">
+                        <div><strong id="abrFinalMine"></strong>You</div>
+                        <div><strong id="abrFinalBot"></strong>Algorithm</div>
+                    </div>
+                    <p id="abrStats"></p>
+                    <p id="abrResultHint"></p>
+                    <button id="abrAgain" type="button" class="btn btn-primary btn-lg mb-3">Play again</button>
+                    <a id="abrResearch" href="#jpublications">This is what I did research on. See my papers</a>
+                </div>
+            </div>
+        </dialog>
         <!-- Bootstrap core JS-->
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
         <!-- Core theme JS-->
         <script src="js/scripts.js"></script>
         <!-- Minigame JS-->
-        <script src="js/minigame.js"></script>
+        <script src="js/abr-sim.js"></script>
+        <script src="js/abr-game.js"></script>
     </body>
 </html>
