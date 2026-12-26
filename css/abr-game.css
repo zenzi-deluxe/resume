@@ -1,0 +1,40 @@
+/* "Beat the Buffer" minigame */
+.abr-game {
+  width: min(860px, calc(100vw - 1rem));
+  max-width: none;
+  max-height: calc(100dvh - 1rem);
+  margin: auto;
+  padding: 0.9rem;
+  border: 0;
+  border-radius: 14px;
+  background: #1d1428;
+  color: #fff;
+}
+.abr-game::backdrop { background: rgba(15, 8, 24, 0.75); }
+.abr-game [hidden] { display: none !important; }
+
+.abr-bar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.6rem; }
+.abr-bar h2 { margin: 0; font-size: 1.8rem; color: #fff; }
+.abr-close { padding: 0 0.6rem; border: 0; background: none; color: #fff; font-size: 1.8rem; line-height: 1; }
+
+.abr-hud { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 1.2rem; margin-bottom: 0.6rem; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+.abr-buffer { display: flex; flex: 1 1 220px; align-items: center; gap: 0.6rem; }
+.abr-buffer-track { flex: 1; height: 12px; overflow: hidden; border-radius: 6px; background: rgba(255, 255, 255, 0.18); }
+#abrBufferFill { height: 100%; background: #5ff0dc; }
+#abrBufferFill.low { background: #ff6b5e; }
+#abrBufferText { min-width: 3.2em; text-align: right; }
+
+.abr-stage { position: relative; overflow: hidden; border-radius: 8px; }
+#abrCanvas { display: block; width: 100%; height: min(420px, 58dvh); outline: none; cursor: pointer; touch-action: none; }
+.abr-timeline { position: absolute; right: 0; bottom: 0; left: 0; height: 5px; background: rgba(255, 255, 255, 0.3); pointer-events: none; }
+#abrProgress { width: 0; height: 100%; background: #e2714a; }
+#abrEvent { position: absolute; top: 10px; left: 50%; padding: 0.3rem 0.9rem; border-radius: 99px; background: rgba(15, 8, 24, 0.85); font-weight: 800; white-space: nowrap; transform: translateX(-50%); pointer-events: none; }
+
+.abr-panel { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; overflow: auto; padding: 1rem; background: rgba(20, 12, 30, 0.88); text-align: center; }
+.abr-panel > :first-child { margin-top: auto; }
+.abr-panel > :last-child { margin-bottom: auto; }
+.abr-panel h3 { color: #fff; }
+.abr-panel p { max-width: 34rem; margin-bottom: 0.7rem; }
+.abr-panel a { color: #ffb797; }
+.abr-final { display: flex; gap: 2.5rem; margin-bottom: 0.5rem; }
+.abr-final strong { display: block; font-size: 2.2rem; line-height: 1.1; }

@@ -20,6 +20,7 @@
         <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
         <!-- Core theme CSS (includes Bootstrap)-->
         <link href="css/styles.css" rel="stylesheet" />
+        <link href="css/abr-game.css" rel="stylesheet" />
     </head>
     <body id="page-top">
         <!-- Navigation-->
@@ -44,21 +45,6 @@
         </nav>
         <!-- Page Content-->
         <div class="container-fluid p-0">
-            <!-- Minigame -->
-            <div id="gameCanvasWrapper">
-                <!-- Legend -->
-                <div id="gameLegend">
-                    <strong>Controls:</strong> 
-                    <span style="margin-left:10px;">⬅️ Left</span> 
-                    <span style="margin-left:10px;">➡️ Right</span> 
-                    <br>
-                    <strong>Legend:</strong> 
-                    <span style="margin-left:10px;">👍 Accepted</span> 
-                    <span style="margin-left:10px;">👎 Rejected</span>
-                </div>
-                <button id="phdButton">Get PhD 🎓</button>
-                <canvas id="gameCanvas" width="300" height="400"></canvas>
-            </div>
             <!-- About-->
             <section class="resume-section" id="about">
                 <div class="resume-section-content">
@@ -93,6 +79,9 @@
                         <a class="social-icon" href="https://github.com/zenzi-deluxe" target="_blank"><i class="fab fa-github"></i></a>
                         <a class="social-icon" href="https://scholar.google.com/citations?user=UWGXqY0AAAAJ&hl=en" target="_blank"><i class="fa-brands fa-google-scholar"></i></a>
                         <a class="social-icon" href="https://orcid.org/0000-0003-3689-6315" target="_blank"><i class="fa-brands fa-orcid"></i></a>
+                    </div>
+                    <div class="mt-5">
+                        <button id="abrOpen" type="button" class="btn btn-primary btn-lg">▶ Play: can you beat a streaming algorithm?</button>
                     </div>
                 </div>
             </section>
@@ -816,11 +805,50 @@
             </section>
             -->
         </div>
+        <!-- Minigame -->
+        <dialog id="abrGame" class="abr-game" aria-labelledby="abrTitle">
+            <div class="abr-bar">
+                <h2 id="abrTitle">Beat the Buffer</h2>
+                <button id="abrClose" type="button" class="abr-close" aria-label="Close game">&times;</button>
+            </div>
+            <div class="abr-hud">
+                <span>You <strong id="abrScore">0</strong></span>
+                <span>🤖 <strong id="abrBotScore">0</strong></span>
+                <div class="abr-buffer">
+                    <span>Buffer</span>
+                    <div class="abr-buffer-track"><div id="abrBufferFill"></div></div>
+                    <span id="abrBufferText"></span>
+                </div>
+            </div>
+            <div class="abr-stage">
+                <canvas id="abrCanvas" tabindex="-1" aria-label="Game: choose the video quality while the network changes"></canvas>
+                <div id="abrEvent" hidden></div>
+                <div class="abr-timeline"><div id="abrProgress"></div></div>
+                <div id="abrIntro" class="abr-panel">
+                    <h3>You are the streaming algorithm</h3>
+                    <p>Pick the video quality while the network changes. Higher quality scores more, but <strong>above the green line</strong> your buffer drains. If it is empty, the video stalls. Nobody knows the future: you see <strong>three possible networks</strong> and how likely each one is.</p>
+                    <p>Use <strong>↑ ↓</strong>, or tap a lane. Every quality change costs a few points.</p>
+                    <button id="abrStart" type="button" class="btn btn-primary btn-lg">Start streaming</button>
+                </div>
+                <div id="abrResult" class="abr-panel" hidden>
+                    <h3 id="abrResultTitle"></h3>
+                    <div class="abr-final">
+                        <div><strong id="abrFinalMine"></strong>You</div>
+                        <div><strong id="abrFinalBot"></strong>Algorithm</div>
+                    </div>
+                    <p id="abrStats"></p>
+                    <p id="abrResultHint"></p>
+                    <button id="abrAgain" type="button" class="btn btn-primary btn-lg mb-3">Play again</button>
+                    <a id="abrResearch" href="#jpublications">This is what I did research on. See my papers</a>
+                </div>
+            </div>
+        </dialog>
         <!-- Bootstrap core JS-->
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
         <!-- Core theme JS-->
         <script src="js/scripts.js"></script>
         <!-- Minigame JS-->
-        <script src="js/minigame.js"></script>
+        <script src="js/abr-sim.js"></script>
+        <script src="js/abr-game.js"></script>
     </body>
 </html>
