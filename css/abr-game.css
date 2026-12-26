@@ -38,3 +38,17 @@
 .abr-panel a { color: #ffb797; }
 .abr-final { display: flex; gap: 2.5rem; margin-bottom: 0.5rem; }
 .abr-final strong { display: block; font-size: 2.2rem; line-height: 1.1; }
+
+/* Live preview that opens the game */
+/* Beside the name if there is room, otherwise below the contact details */
+.about-header { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem 2.5rem; }
+.abr-preview { display: block; flex: 1 1 280px; max-width: 560px; overflow: hidden; padding: 0; border: 0; border-radius: 14px; background: #1d1428; color: #fff; text-align: left; box-shadow: 0 4px 14px rgba(29, 20, 40, 0.25); transition: transform 0.2s, box-shadow 0.2s; }
+.abr-preview:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(29, 20, 40, 0.35); }
+.abr-preview:focus-visible { outline: 3px solid #bd5d38; outline-offset: 3px; }
+#abrPreview { display: block; width: 100%; height: 200px; }
+.abr-preview-caption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; padding: 0.6rem 1rem; }
+.abr-preview-caption span { color: #5ff0dc; font-weight: 800; }
+@media (prefers-reduced-motion: reduce) {
+  .abr-preview { transition: none; }
+  .abr-preview:hover { transform: none; }
+}
